@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | DC Nexus Pro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="index.html"><img src="img/dc-logo.png" alt="DC" class="brand-logo" /> DC Nexus Pro</a>
+      <button id="logoutBtn" class="btn btn-outline">Cerrar sesión</button>
+    </div>
+  </header>
+  <main class="section">
+    <div class="container" style="display:grid; gap:16px;">
+      <div class="cards-grid">
+        <article class="card">
+          <h2 id="userWelcome">Bienvenido</h2>
+          <p id="userEmail" style="color:var(--muted);"></p>
+        </article>
+        <article class="card">
+          <h3>Mis solicitudes</h3>
+          <div id="myRequests" class="table-wrapper">
+            <table>
+              <thead><tr><th>Documento</th><th>Estado</th><th>Fecha</th><th>Voucher</th></tr></thead>
+              <tbody id="myRequestsBody"><tr><td colspan="4">Cargando...</td></tr></tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>

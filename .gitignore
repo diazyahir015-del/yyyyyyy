@@ -1,0 +1,13 @@
+﻿node_modules/
+.env
+.env.local
+uploads/
+database/*.json
+npm-debug.log*
+dist/
+prisma/dev.db
+prisma/dev.db-journal
+uploads/
+
+
+.fake

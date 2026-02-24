@@ -1,0 +1,37 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulario | DC Nexus Pro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="index.html"><img src="img/dc-logo.png" alt="DC" class="brand-logo" /> DC Nexus Pro</a>
+      <a class="btn btn-outline" href="dashboard.html">Panel</a>
+    </div>
+  </header>
+  <main class="section">
+    <div class="container" style="display:grid; gap:18px;">
+      <h1 style="margin:0;">Completa tu solicitud</h1>
+      <div class="card">
+        <form id="documentForm" class="form">
+          <div class="form-grid" id="docFields"></div>
+          <div>
+            <label for="summary">Resumen del caso</label>
+            <textarea id="summary" name="summary" rows="4" required placeholder="Describe brevemente tu solicitud"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit" id="docSubmit">Enviar solicitud</button>
+          <div id="docMessage" class="alert" style="display:none;"></div>
+        </form>
+      </div>
+    </div>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>

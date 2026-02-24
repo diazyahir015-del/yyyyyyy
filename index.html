@@ -1,0 +1,123 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DC Nexus Pro | Trámites digitales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="index.html"><img src="img/dc-logo.png" alt="DC" class="brand-logo" /> DC Nexus Pro</a>
+      <nav class="main-nav">
+        <a href="#documentos">Documentos</a>
+        <a href="#flujo">Flujo</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="requests.html">Admin</a>
+        <a class="btn btn-outline" href="login.html">Ingresar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badges"><span class="badge">Seguridad bancaria</span><span class="badge">Soporte humano</span></div>
+          <h1>Plataforma premium para tramitar tus documentos en minutos.</h1>
+          <p>Solicita actas o CURP, paga por transferencia y da seguimiento con panel administrable y notificaciones.</p>
+          <div class="hero-badges">
+            <span class="badge">JWT + CSP</span>
+            <span class="badge">Pagos guiados</span>
+            <span class="badge">Panel SaaS</span>
+          </div>
+          <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn btn-primary" href="#documentos">Empezar</a>
+            <a class="btn btn-ghost" href="https://wa.me/524498394179" target="_blank" rel="noopener">Hablar con asesor</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Visor rápido</h3>
+          <div class="metrics-grid">
+            <div class="metric"><span>Solicitudes hoy</span><strong id="kpiToday">—</strong></div>
+            <div class="metric"><span>Aprobadas</span><strong id="kpiApproved">—</strong></div>
+            <div class="metric"><span>En revisión</span><strong id="kpiReview">—</strong></div>
+            <div class="metric"><span>Monto total</span><strong id="kpiAmount">—</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="documentos" class="section">
+      <div class="container">
+        <h2>Trámites disponibles</h2>
+        <p class="section-lead">Selecciona un flujo y completa tu formulario seguro.</p>
+        <div class="cards-grid docs-grid">
+          <article class="card">
+            <h3>Acta de nacimiento</h3>
+            <p>Datos de registro civil, validación y seguimiento en línea.</p>
+            <a class="btn btn-primary" href="document-form.html?doc=ACTA">Llenar formulario</a>
+          </article>
+          <article class="card">
+            <h3>CURP</h3>
+            <p>Captura y validación de identidad para generación o consulta.</p>
+            <a class="btn btn-primary" href="document-form.html?doc=CURP">Llenar formulario</a>
+          </article>
+          <article class="card">
+            <h3>Asesoría personalizada</h3>
+            <p>No sabes qué trámite necesitas, te guiamos por chat.</p>
+            <a class="btn btn-outline" href="https://wa.me/524498394179" target="_blank" rel="noopener">Hablar ahora</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="flujo" class="section">
+      <div class="container">
+        <h2>Flujo seguro de punta a punta</h2>
+        <div class="steps">
+          <div class="card"><div class="step-num">1</div><h3>Autenticación</h3><p>JWT en cookies httpOnly + CSRF token.</p></div>
+          <div class="card"><div class="step-num">2</div><h3>Solicitud</h3><p>Formulario validado con Zod y guardado en Postgres.</p></div>
+          <div class="card"><div class="step-num">3</div><h3>Pago y voucher</h3><p>Sube comprobante protegido; admin revisa y aprueba.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="dashboard" class="section">
+      <div class="container">
+        <h2>Dashboard estilo SaaS</h2>
+        <p class="section-lead">Métricas, filtros y paginación para operar como un negocio real.</p>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Panel de usuario</h3>
+            <p>Consulta tus solicitudes, estados y vouchers.</p>
+            <a class="btn btn-primary" href="dashboard.html">Ir al panel</a>
+          </article>
+          <article class="card">
+            <h3>Panel admin</h3>
+            <p>Tabla paginada, filtros por estado/fecha y cambio de status inline.</p>
+            <a class="btn btn-outline" href="requests.html">Abrir admin</a>
+          </article>
+          <article class="card">
+            <h3>Seguridad avanzada</h3>
+            <p>CSP estricta, rate limits, logs con Pino y auditoría.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="section" style="padding:24px 0; background: var(--surface-2); border-top:1px solid rgba(255,255,255,0.06);">
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+      <span>© <span id="year"></span> DC Nexus Pro.</span>
+      <span style="color:var(--muted);">Infra segura: Postgres · Prisma · JWT · Docker</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
